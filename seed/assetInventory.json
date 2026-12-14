@@ -1,0 +1,461 @@
+[
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.00.jpeg",
+    "slug": "dell-latitude-5290-keyboard",
+    "productGroup": "dell-latitude-5290",
+    "brand": "Dell",
+    "role": "Keyboard Deck & Intel Core i5 8th Gen Badge",
+    "alt": "Dell Latitude 5290 keyboard deck with Intel Core i5 8th Gen badge and precision touchpad",
+    "originalDimensions": "1065x1600",
+    "aspectRatio": 0.666,
+    "canonicalWebp": "/assets/products/dell-latitude-5290-keyboard.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-5290-keyboard.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-5290-keyboard-480w.webp",
+        "960": "/assets/products/dell-latitude-5290-keyboard-960w.webp",
+        "1440": "/assets/products/dell-latitude-5290-keyboard-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-5290-keyboard-480w.avif",
+        "960": "/assets/products/dell-latitude-5290-keyboard-960w.avif",
+        "1440": "/assets/products/dell-latitude-5290-keyboard-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-5290-keyboard-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.03.jpeg",
+    "slug": "hp-elitebook-chassis-hinge",
+    "productGroup": "hp-elitebook-840",
+    "brand": "HP",
+    "role": "Rear Vent Grille & Silver Lid Detail",
+    "alt": "HP EliteBook brushed aluminum chassis underside vent grille and modern HP lid emblem",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/hp-elitebook-chassis-hinge.webp",
+    "canonicalJpg": "/assets/products/hp-elitebook-chassis-hinge.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/hp-elitebook-chassis-hinge-480w.webp",
+        "960": "/assets/products/hp-elitebook-chassis-hinge-960w.webp",
+        "1440": "/assets/products/hp-elitebook-chassis-hinge-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/hp-elitebook-chassis-hinge-480w.avif",
+        "960": "/assets/products/hp-elitebook-chassis-hinge-960w.avif",
+        "1440": "/assets/products/hp-elitebook-chassis-hinge-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/hp-elitebook-chassis-hinge-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.04.jpeg",
+    "slug": "hp-elitebook-keyboard-lid",
+    "productGroup": "hp-elitebook-840",
+    "brand": "HP",
+    "role": "Bang & Olufsen Keyboard Deck & Lid Pair",
+    "alt": "HP EliteBook silver keyboard deck with Bang and Olufsen audio, fingerprint reader, and Core i5 badge",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/hp-elitebook-keyboard-lid.webp",
+    "canonicalJpg": "/assets/products/hp-elitebook-keyboard-lid.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/hp-elitebook-keyboard-lid-480w.webp",
+        "960": "/assets/products/hp-elitebook-keyboard-lid-960w.webp",
+        "1440": "/assets/products/hp-elitebook-keyboard-lid-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/hp-elitebook-keyboard-lid-480w.avif",
+        "960": "/assets/products/hp-elitebook-keyboard-lid-960w.avif",
+        "1440": "/assets/products/hp-elitebook-keyboard-lid-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/hp-elitebook-keyboard-lid-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.05.jpeg",
+    "slug": "hp-elitebook-open-front",
+    "productGroup": "hp-elitebook-840",
+    "brand": "HP",
+    "role": "Primary Open Front Display View",
+    "alt": "HP EliteBook open front angle showing thin-bezel anti-glare display and backlit keyboard",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/hp-elitebook-open-front.webp",
+    "canonicalJpg": "/assets/products/hp-elitebook-open-front.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/hp-elitebook-open-front-480w.webp",
+        "960": "/assets/products/hp-elitebook-open-front-960w.webp",
+        "1440": "/assets/products/hp-elitebook-open-front-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/hp-elitebook-open-front-480w.avif",
+        "960": "/assets/products/hp-elitebook-open-front-960w.avif",
+        "1440": "/assets/products/hp-elitebook-open-front-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/hp-elitebook-open-front-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.06.jpeg",
+    "slug": "hp-elitebook-top-lid",
+    "productGroup": "hp-elitebook-840",
+    "brand": "HP",
+    "role": "Closed Silver Top Lid",
+    "alt": "HP EliteBook closed anodized silver lid with minimalist HP logo",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/hp-elitebook-top-lid.webp",
+    "canonicalJpg": "/assets/products/hp-elitebook-top-lid.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/hp-elitebook-top-lid-480w.webp",
+        "960": "/assets/products/hp-elitebook-top-lid-960w.webp",
+        "1440": "/assets/products/hp-elitebook-top-lid-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/hp-elitebook-top-lid-480w.avif",
+        "960": "/assets/products/hp-elitebook-top-lid-960w.avif",
+        "1440": "/assets/products/hp-elitebook-top-lid-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/hp-elitebook-top-lid-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.06 (1).jpeg",
+    "slug": "dell-optiplex-micro-stack",
+    "productGroup": "dell-optiplex-micro",
+    "brand": "Dell",
+    "role": "Batch Inventory Stack on Shelf",
+    "alt": "Inspected batch of Dell OptiPlex 3020 and 9020 Micro compact desktop computers",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-optiplex-micro-stack.webp",
+    "canonicalJpg": "/assets/products/dell-optiplex-micro-stack.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-optiplex-micro-stack-480w.webp",
+        "960": "/assets/products/dell-optiplex-micro-stack-960w.webp",
+        "1440": "/assets/products/dell-optiplex-micro-stack-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-optiplex-micro-stack-480w.avif",
+        "960": "/assets/products/dell-optiplex-micro-stack-960w.avif",
+        "1440": "/assets/products/dell-optiplex-micro-stack-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-optiplex-micro-stack-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.07.jpeg",
+    "slug": "dell-optiplex-micro-front-row",
+    "productGroup": "dell-optiplex-micro",
+    "brand": "Dell",
+    "role": "Upright Front Bezel & USB 3.0 View",
+    "alt": "Dell OptiPlex 9020 and 3020 Micro desktops standing upright showing front USB 3.0 and audio ports",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-optiplex-micro-front-row.webp",
+    "canonicalJpg": "/assets/products/dell-optiplex-micro-front-row.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-optiplex-micro-front-row-480w.webp",
+        "960": "/assets/products/dell-optiplex-micro-front-row-960w.webp",
+        "1440": "/assets/products/dell-optiplex-micro-front-row-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-optiplex-micro-front-row-480w.avif",
+        "960": "/assets/products/dell-optiplex-micro-front-row-960w.avif",
+        "1440": "/assets/products/dell-optiplex-micro-front-row-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-optiplex-micro-front-row-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.07 (1).jpeg",
+    "slug": "dell-optiplex-micro-with-mouse",
+    "productGroup": "dell-optiplex-micro",
+    "brand": "Dell",
+    "role": "Desktop Units with Dell MS116 Mouse",
+    "alt": "Dell OptiPlex Micro business desktops paired with boxed Dell MS116 wired optical mouse",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-optiplex-micro-with-mouse.webp",
+    "canonicalJpg": "/assets/products/dell-optiplex-micro-with-mouse.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-optiplex-micro-with-mouse-480w.webp",
+        "960": "/assets/products/dell-optiplex-micro-with-mouse-960w.webp",
+        "1440": "/assets/products/dell-optiplex-micro-with-mouse-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-optiplex-micro-with-mouse-480w.avif",
+        "960": "/assets/products/dell-optiplex-micro-with-mouse-960w.avif",
+        "1440": "/assets/products/dell-optiplex-micro-with-mouse-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-optiplex-micro-with-mouse-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.08.jpeg",
+    "slug": "dell-optiplex-9020-micro-ports",
+    "productGroup": "dell-optiplex-micro",
+    "brand": "Dell",
+    "role": "Front & Rear I/O Port Inspection",
+    "alt": "Dell OptiPlex 9020 Micro front and rear ports showing Wi-Fi antenna jack, RJ-45, USB 3.0, VGA, and DisplayPort",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-optiplex-9020-micro-ports.webp",
+    "canonicalJpg": "/assets/products/dell-optiplex-9020-micro-ports.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-optiplex-9020-micro-ports-480w.webp",
+        "960": "/assets/products/dell-optiplex-9020-micro-ports-960w.webp",
+        "1440": "/assets/products/dell-optiplex-9020-micro-ports-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-optiplex-9020-micro-ports-480w.avif",
+        "960": "/assets/products/dell-optiplex-9020-micro-ports-960w.avif",
+        "1440": "/assets/products/dell-optiplex-9020-micro-ports-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-optiplex-9020-micro-ports-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.08 (1).jpeg",
+    "slug": "dell-latitude-7410-stack",
+    "productGroup": "dell-latitude-7410",
+    "brand": "Dell",
+    "role": "Primary Carbon-Weave Lid & Batch View",
+    "alt": "Dell Latitude 7410 carbon-fiber weave lid business ultrabook resting on inspected inventory stack",
+    "originalDimensions": "3120x4160",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-latitude-7410-stack.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-7410-stack.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-7410-stack-480w.webp",
+        "960": "/assets/products/dell-latitude-7410-stack-960w.webp",
+        "1440": "/assets/products/dell-latitude-7410-stack-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-7410-stack-480w.avif",
+        "960": "/assets/products/dell-latitude-7410-stack-960w.avif",
+        "1440": "/assets/products/dell-latitude-7410-stack-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-7410-stack-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.09.jpeg",
+    "slug": "dell-latitude-7410-ports",
+    "productGroup": "dell-latitude-7410",
+    "brand": "Dell",
+    "role": "Thunderbolt USB-C & HDMI Side Ports",
+    "alt": "Dell Latitude 7410 side profile displaying HDMI, dual USB-C Thunderbolt, microSD, and SmartCard ports",
+    "originalDimensions": "3120x4160",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-latitude-7410-ports.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-7410-ports.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-7410-ports-480w.webp",
+        "960": "/assets/products/dell-latitude-7410-ports-960w.webp",
+        "1440": "/assets/products/dell-latitude-7410-ports-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-7410-ports-480w.avif",
+        "960": "/assets/products/dell-latitude-7410-ports-960w.avif",
+        "1440": "/assets/products/dell-latitude-7410-ports-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-7410-ports-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.11.jpeg",
+    "slug": "dell-latitude-7410-keyboard",
+    "productGroup": "dell-latitude-7410",
+    "brand": "Dell",
+    "role": "Keyboard Deck & Intel Core i5 vPro Badge",
+    "alt": "Dell Latitude 7410 matte keyboard deck with Intel Core i5 vPro badge and precision touchpad",
+    "originalDimensions": "3120x4160",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-latitude-7410-keyboard.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-7410-keyboard.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-7410-keyboard-480w.webp",
+        "960": "/assets/products/dell-latitude-7410-keyboard-960w.webp",
+        "1440": "/assets/products/dell-latitude-7410-keyboard-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-7410-keyboard-480w.avif",
+        "960": "/assets/products/dell-latitude-7410-keyboard-960w.avif",
+        "1440": "/assets/products/dell-latitude-7410-keyboard-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-7410-keyboard-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.11 (1).jpeg",
+    "slug": "dell-latitude-7410-bottom-spec",
+    "productGroup": "dell-latitude-7410",
+    "brand": "Dell",
+    "role": "Bottom Chassis Label & Windows Pro COA",
+    "alt": "Dell Latitude 7410 bottom panel showing Latitude 7410 model stamp, cooling vents, and Windows Pro license badge",
+    "originalDimensions": "3120x4160",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-latitude-7410-bottom-spec.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-7410-bottom-spec.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-7410-bottom-spec-480w.webp",
+        "960": "/assets/products/dell-latitude-7410-bottom-spec-960w.webp",
+        "1440": "/assets/products/dell-latitude-7410-bottom-spec-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-7410-bottom-spec-480w.avif",
+        "960": "/assets/products/dell-latitude-7410-bottom-spec-960w.avif",
+        "1440": "/assets/products/dell-latitude-7410-bottom-spec-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-7410-bottom-spec-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.12.jpeg",
+    "slug": "dell-optiplex-3050-sff-front-rear",
+    "productGroup": "dell-optiplex-3050-sff",
+    "brand": "Dell",
+    "role": "OptiPlex 3050 SFF Front & Rear I/O",
+    "alt": "Dell OptiPlex 3050 Small Form Factor desktop front Intel Core i3 7th Gen badge and rear HDMI, DisplayPort, USB 3.0 ports",
+    "originalDimensions": "900x1600",
+    "aspectRatio": 0.563,
+    "canonicalWebp": "/assets/products/dell-optiplex-3050-sff-front-rear.webp",
+    "canonicalJpg": "/assets/products/dell-optiplex-3050-sff-front-rear.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-optiplex-3050-sff-front-rear-480w.webp",
+        "960": "/assets/products/dell-optiplex-3050-sff-front-rear-960w.webp",
+        "1440": "/assets/products/dell-optiplex-3050-sff-front-rear-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-optiplex-3050-sff-front-rear-480w.avif",
+        "960": "/assets/products/dell-optiplex-3050-sff-front-rear-960w.avif",
+        "1440": "/assets/products/dell-optiplex-3050-sff-front-rear-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-optiplex-3050-sff-front-rear-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.12 (1).jpeg",
+    "slug": "dell-latitude-5290-open-display",
+    "productGroup": "dell-latitude-5290",
+    "brand": "Dell",
+    "role": "Primary Powered-On Open Laptop View",
+    "alt": "Dell Latitude 5290 powered on displaying desktop screen with Intel Core i5 8th Gen badge",
+    "originalDimensions": "1527x1600",
+    "aspectRatio": 0.954,
+    "canonicalWebp": "/assets/products/dell-latitude-5290-open-display.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-5290-open-display.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-5290-open-display-480w.webp",
+        "960": "/assets/products/dell-latitude-5290-open-display-960w.webp",
+        "1440": "/assets/products/dell-latitude-5290-open-display-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-5290-open-display-480w.avif",
+        "960": "/assets/products/dell-latitude-5290-open-display-960w.avif",
+        "1440": "/assets/products/dell-latitude-5290-open-display-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-5290-open-display-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.13.jpeg",
+    "slug": "dell-latitude-5290-bottom-spec",
+    "productGroup": "dell-latitude-5290",
+    "brand": "Dell",
+    "role": "Bottom Chassis Stamp Latitude 5290",
+    "alt": "Dell Latitude 5290 bottom chassis clearly showing Latitude 5290 model stamp and thermal intake vents",
+    "originalDimensions": "1200x1600",
+    "aspectRatio": 0.75,
+    "canonicalWebp": "/assets/products/dell-latitude-5290-bottom-spec.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-5290-bottom-spec.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-5290-bottom-spec-480w.webp",
+        "960": "/assets/products/dell-latitude-5290-bottom-spec-960w.webp",
+        "1440": "/assets/products/dell-latitude-5290-bottom-spec-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-5290-bottom-spec-480w.avif",
+        "960": "/assets/products/dell-latitude-5290-bottom-spec-960w.avif",
+        "1440": "/assets/products/dell-latitude-5290-bottom-spec-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-5290-bottom-spec-960w.jpg"
+      }
+    }
+  },
+  {
+    "originalFile": "WhatsApp Image 2026-12-04 at 21.20.13 (1).jpeg",
+    "slug": "dell-latitude-5290-top-lid",
+    "productGroup": "dell-latitude-5290",
+    "brand": "Dell",
+    "role": "Closed Matte Black Top Lid",
+    "alt": "Dell Latitude 5290 closed matte black lid with centered Dell emblem",
+    "originalDimensions": "1600x1588",
+    "aspectRatio": 1.008,
+    "canonicalWebp": "/assets/products/dell-latitude-5290-top-lid.webp",
+    "canonicalJpg": "/assets/products/dell-latitude-5290-top-lid.jpg",
+    "variants": {
+      "webp": {
+        "480": "/assets/products/dell-latitude-5290-top-lid-480w.webp",
+        "960": "/assets/products/dell-latitude-5290-top-lid-960w.webp",
+        "1440": "/assets/products/dell-latitude-5290-top-lid-1440w.webp"
+      },
+      "avif": {
+        "480": "/assets/products/dell-latitude-5290-top-lid-480w.avif",
+        "960": "/assets/products/dell-latitude-5290-top-lid-960w.avif",
+        "1440": "/assets/products/dell-latitude-5290-top-lid-1440w.avif"
+      },
+      "jpg": {
+        "960": "/assets/products/dell-latitude-5290-top-lid-960w.jpg"
+      }
+    }
+  }
+]
